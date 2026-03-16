@@ -1,0 +1,8 @@
+/build
+/.gradle
+/.idea
+/.kotlin
+app/google-services.json
+build
+/local.properties
+.DS_Store
